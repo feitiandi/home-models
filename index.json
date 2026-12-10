@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-10",
+  "homePackage": "com.example.gy",
+  "bundles": [
+    {
+      "name": "COD_INT8_256",
+      "asset": "assets/COD_INT8_256.onnx.enc",
+      "file": "model_bundle_COD_INT8_256.apk",
+      "sha256": "c51fc5563122f0d54a9d3cfdcfb6f0721ee2e36151a1f617b9c1d3e1ab8651a5",
+      "size": 4026724
+    },
+    {
+      "name": "Delta_INT8_192",
+      "asset": "assets/Delta_INT8_192.onnx.enc",
+      "file": "model_bundle_Delta_INT8_192.apk",
+      "sha256": "1f1ae43a9002b537ac6984acf7d90eebed653bce01b72740ed667fe1bf26244e",
+      "size": 4022630
+    },
+    {
+      "name": "Delta_INT8_256",
+      "asset": "assets/Delta_INT8_256.onnx.enc",
+      "file": "model_bundle_Delta_INT8_256.apk",
+      "sha256": "701dc4056a320ac74e4f5cbff3a50c54dfc2a877434a62d6900634b9edf8dfef",
+      "size": 4026726
+    },
+    {
+      "name": "PUBG_INT8_192",
+      "asset": "assets/PUBG_INT8_192.onnx.enc",
+      "file": "model_bundle_PUBG_INT8_192.apk",
+      "sha256": "159471f9b7872f251b395c77d25cf857bc876a717c2f075c72365df3b914e1f2",
+      "size": 2994533
+    },
+    {
+      "name": "Valorant_INT8_256",
+      "asset": "assets/Valorant_INT8_256.onnx.enc",
+      "file": "model_bundle_Valorant_INT8_256.apk",
+      "sha256": "10eceb0bbcfd9c0883e2bb8bb546df3284ab87342d80bf0384af68f8c76ce569",
+      "size": 3322217
+    }
+  ],
+  "excluded": [
+    "Delta_INT8_210.onnx.enc",
+    "CF_INT8_210.onnx.enc",
+    "ArenaBreakout_INT8_192.onnx.enc(0 bytes)"
+  ]
+}
