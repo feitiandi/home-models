@@ -1,107 +1,103 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "homePackage": "com.example.gy",
+  "encrypted": true,
   "bundles": [
     {
-      "file": "model_bundle_CF_INT8_192.apk",
-      "asset": "CF_INT8_192.onnx.enc",
-      "apk_size": 2974051,
-      "asset_size": 2965776,
-      "sha256": "f8fc3a1be4db5feb460a1bd3759ea5b538824507b0b0c6c9e45ea9e35afa2576",
-      "name": "CF_INT8_192"
+      "file": "model_bundle_CF_INT8_192.apk.enc",
+      "apk": "model_bundle_CF_INT8_192.apk",
+      "name": "model_bundle_CF_INT8_192",
+      "enc_size": 2974083,
+      "sha256_enc": "6ed6640f7062827faf96cd085a9484fe4b6d88417687bb0823d328aa8ba7318d",
+      "sha256_apk": "f8fc3a1be4db5feb460a1bd3759ea5b538824507b0b0c6c9e45ea9e35afa2576"
     },
     {
-      "file": "model_bundle_CF_INT8_256.apk",
-      "asset": "CF_INT8_256.onnx.enc",
-      "apk_size": 3002723,
-      "asset_size": 2993280,
-      "sha256": "361df4e8f61348e056b2e5d178801aa8af28cf97a6caecafd2cdaaab482cffb9",
-      "name": "CF_INT8_256"
+      "file": "model_bundle_CF_INT8_256.apk.enc",
+      "apk": "model_bundle_CF_INT8_256.apk",
+      "name": "model_bundle_CF_INT8_256",
+      "enc_size": 3002755,
+      "sha256_enc": "35a361a2ffce2939928a27ce5e8c7f4c1701d9d9eaa4aa265dd0ef48a26cea9c",
+      "sha256_apk": "361df4e8f61348e056b2e5d178801aa8af28cf97a6caecafd2cdaaab482cffb9"
     },
     {
-      "file": "model_bundle_COD_INT8_192.apk",
-      "asset": "COD_INT8_192.onnx.enc",
-      "apk_size": 4022628,
-      "asset_size": 4012464,
-      "sha256": "1f3d4b1e86a0be0b1c3365fc604ab8fdab64a1221c5943d2ad3bb14e3ee4b211",
-      "name": "COD_INT8_192"
+      "file": "model_bundle_COD_INT8_192.apk.enc",
+      "apk": "model_bundle_COD_INT8_192.apk",
+      "name": "model_bundle_COD_INT8_192",
+      "enc_size": 4022660,
+      "sha256_enc": "ba4d66da95ea628e7834786534ae9db4adde69973fab15662f0de5b8d29471e9",
+      "sha256_apk": "1f3d4b1e86a0be0b1c3365fc604ab8fdab64a1221c5943d2ad3bb14e3ee4b211"
     },
     {
-      "file": "model_bundle_COD_INT8_256.apk",
-      "asset": "COD_INT8_256.onnx.enc",
-      "apk_size": 4026724,
-      "asset_size": 4018944,
-      "sha256": "c51fc5563122f0d54a9d3cfdcfb6f0721ee2e36151a1f617b9c1d3e1ab8651a5",
-      "name": "COD_INT8_256"
+      "file": "model_bundle_COD_INT8_256.apk.enc",
+      "apk": "model_bundle_COD_INT8_256.apk",
+      "name": "model_bundle_COD_INT8_256",
+      "enc_size": 4026756,
+      "sha256_enc": "162b42de47f2ca2028cf5a9dd27c4791bfc66d60971d7658f64c6b46c130933b",
+      "sha256_apk": "c51fc5563122f0d54a9d3cfdcfb6f0721ee2e36151a1f617b9c1d3e1ab8651a5"
     },
     {
-      "file": "model_bundle_Delta_INT8_192.apk",
-      "asset": "Delta_INT8_192.onnx.enc",
-      "apk_size": 4022630,
-      "asset_size": 4012464,
-      "sha256": "1f1ae43a9002b537ac6984acf7d90eebed653bce01b72740ed667fe1bf26244e",
-      "name": "Delta_INT8_192"
+      "file": "model_bundle_Delta_INT8_192.apk.enc",
+      "apk": "model_bundle_Delta_INT8_192.apk",
+      "name": "model_bundle_Delta_INT8_192",
+      "enc_size": 4022662,
+      "sha256_enc": "d66c6c9f92a1736abe47887cb54dfef3c3eaccfb986aab34557b66a39c568082",
+      "sha256_apk": "1f1ae43a9002b537ac6984acf7d90eebed653bce01b72740ed667fe1bf26244e"
     },
     {
-      "file": "model_bundle_Delta_INT8_256.apk",
-      "asset": "Delta_INT8_256.onnx.enc",
-      "apk_size": 4026726,
-      "asset_size": 4018944,
-      "sha256": "701dc4056a320ac74e4f5cbff3a50c54dfc2a877434a62d6900634b9edf8dfef",
-      "name": "Delta_INT8_256"
+      "file": "model_bundle_Delta_INT8_256.apk.enc",
+      "apk": "model_bundle_Delta_INT8_256.apk",
+      "name": "model_bundle_Delta_INT8_256",
+      "enc_size": 4026758,
+      "sha256_enc": "877673829fbdcc463a9c515b07cf0caec9f0d71695dfd7868db5b5790f6de80f",
+      "sha256_apk": "701dc4056a320ac74e4f5cbff3a50c54dfc2a877434a62d6900634b9edf8dfef"
     },
     {
-      "file": "model_bundle_PUBG_INT8_192.apk",
-      "asset": "PUBG_INT8_192.onnx.enc",
-      "apk_size": 2994533,
-      "asset_size": 2987456,
-      "sha256": "159471f9b7872f251b395c77d25cf857bc876a717c2f075c72365df3b914e1f2",
-      "name": "PUBG_INT8_192"
+      "file": "model_bundle_PUBG_INT8_192.apk.enc",
+      "apk": "model_bundle_PUBG_INT8_192.apk",
+      "name": "model_bundle_PUBG_INT8_192",
+      "enc_size": 2994565,
+      "sha256_enc": "bab40e3fc5efbaed4d35b5644f938f56b365bab3173abe20729a5c329ba45c21",
+      "sha256_apk": "159471f9b7872f251b395c77d25cf857bc876a717c2f075c72365df3b914e1f2"
     },
     {
-      "file": "model_bundle_PUBG_INT8_256.apk",
-      "asset": "PUBG_INT8_256.onnx.enc",
-      "apk_size": 2048357,
-      "asset_size": 2041760,
-      "sha256": "fdc8d5f42f45f061de00be20c0aa960b55adf4dd3fad1120b7af485ce4fda8f6",
-      "name": "PUBG_INT8_256"
+      "file": "model_bundle_PUBG_INT8_256.apk.enc",
+      "apk": "model_bundle_PUBG_INT8_256.apk",
+      "name": "model_bundle_PUBG_INT8_256",
+      "enc_size": 2048389,
+      "sha256_enc": "1cea6eb1d4b0d5facff3777edc6e55bf87da6b125bdacf780fc2d639ec52ea51",
+      "sha256_apk": "fdc8d5f42f45f061de00be20c0aa960b55adf4dd3fad1120b7af485ce4fda8f6"
     },
     {
-      "file": "model_bundle_PUBG_INT8_320.apk",
-      "asset": "PUBG_INT8_320.onnx.enc",
-      "apk_size": 2052453,
-      "asset_size": 2045536,
-      "sha256": "3785da051c4ae8a43df0420fd73743043037550587547f262e6f85e1acaec798",
-      "name": "PUBG_INT8_320"
+      "file": "model_bundle_PUBG_INT8_320.apk.enc",
+      "apk": "model_bundle_PUBG_INT8_320.apk",
+      "name": "model_bundle_PUBG_INT8_320",
+      "enc_size": 2052485,
+      "sha256_enc": "12fc85350c2243cecc7ab390fa28b3afb356235ebcbbef7a9d3a2cd14586cce4",
+      "sha256_apk": "3785da051c4ae8a43df0420fd73743043037550587547f262e6f85e1acaec798"
     },
     {
-      "file": "model_bundle_Valorant_INT8_192.apk",
-      "asset": "Valorant_INT8_192.onnx.enc",
-      "apk_size": 3293545,
-      "asset_size": 3284304,
-      "sha256": "e7532b80382598e8a590d72edc97f45d7b8ba7503eefac1388c4fc0279115097",
-      "name": "Valorant_INT8_192"
+      "file": "model_bundle_Valorant_INT8_192.apk.enc",
+      "apk": "model_bundle_Valorant_INT8_192.apk",
+      "name": "model_bundle_Valorant_INT8_192",
+      "enc_size": 3293577,
+      "sha256_enc": "5d9449dc1195bf43043968c19fe3a3ce1d4a0cea37756bb0811266aa295ec9db",
+      "sha256_apk": "e7532b80382598e8a590d72edc97f45d7b8ba7503eefac1388c4fc0279115097"
     },
     {
-      "file": "model_bundle_Valorant_INT8_256.apk",
-      "asset": "Valorant_INT8_256.onnx.enc",
-      "apk_size": 3322217,
-      "asset_size": 3311840,
-      "sha256": "10eceb0bbcfd9c0883e2bb8bb546df3284ab87342d80bf0384af68f8c76ce569",
-      "name": "Valorant_INT8_256"
+      "file": "model_bundle_Valorant_INT8_256.apk.enc",
+      "apk": "model_bundle_Valorant_INT8_256.apk",
+      "name": "model_bundle_Valorant_INT8_256",
+      "enc_size": 3322249,
+      "sha256_enc": "622e178cb067f36dca47ff210f149d9ec49b977eb2a4c0f575bf504a76b81765",
+      "sha256_apk": "10eceb0bbcfd9c0883e2bb8bb546df3284ab87342d80bf0384af68f8c76ce569"
     },
     {
-      "file": "model_bundle_dw192_int8_yolo_tflite.apk",
-      "asset": "dw192_int8_yolo.tflite",
-      "apk_size": 2584933,
-      "asset_size": 3231732,
-      "sha256": "04bc1b92ebf3c4121b990155e858b9cbcdc558991f873f6e940bdee6d17ca091",
-      "name": "dw192_int8_yolo"
+      "file": "model_bundle_dw192_int8_yolo_tflite.apk.enc",
+      "apk": "model_bundle_dw192_int8_yolo_tflite.apk",
+      "name": "model_bundle_dw192_int8_yolo_tflite",
+      "enc_size": 2584965,
+      "sha256_enc": "218d3416e9e34e70c32835b1eea06a22d65c0953bc7d73849551a41bf170e4f8",
+      "sha256_apk": "04bc1b92ebf3c4121b990155e858b9cbcdc558991f873f6e940bdee6d17ca091"
     }
-  ],
-  "excluded": [
-    "所有名称含_210的模型",
-    "ArenaBreakout_*（0字节）",
-    "abcdef/*（1字节占位）"
   ]
 }
